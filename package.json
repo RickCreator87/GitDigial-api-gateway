@@ -10,7 +10,7 @@
     "test": "vitest"
   },
   "dependencies": {
-    "fastify": "^4.0.0",
+    "fastify": "^5.7.4",
     "fastify-swagger": "^7.0.0",
     "fastify-rate-limit": "^6.0.0",
     "fastify-helmet": "^8.0.0",
